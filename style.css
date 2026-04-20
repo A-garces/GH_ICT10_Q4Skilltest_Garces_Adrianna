@@ -1,0 +1,23 @@
+body {
+    color: #ffffff;
+    margin: auto;
+    text-align: center;
+    background-color: #FFF1C1;
+}
+
+.container {
+   max-width: 800px;
+    padding: 5%;
+    border-radius: 50px;
+    margin-top: 5%;
+    outline: 4px solid #FE5F55;
+    background-color: #293462;
+}
+
+.form-check-input {
+margin: auto;
+}
+
+footer {
+    color: #293462;
+}
